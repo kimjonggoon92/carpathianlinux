@@ -1,40 +1,45 @@
 <div align="center">
-<img src="logo.png" alt="carpathian linux logo" width="600" />
+  <img src="logo.png" alt="Carpathian Linux logo" width="600" />
 
 # "Freedom and simplicity, for all."
 </div>
 
 ## About this distribution (TESTING VERSION)
 
-- Hello! Thank you for looking at this page, if you are interested in learning about the development history or information about it, take a look in this category.
+Hello! Thank you for checking out this page. If you are interested in learning about the development history and background of Carpathian Linux, read on!
 
- This Linux distribution began because i was... bored, and couldn't find one that matched my expectations, so, i started with a Docker container, using a Artix Linux base with OpenRC and the Cinnamon desktop environment, since Artix themed their live boot menu, i couldn't get rid of it, so, i continued with a Debian base, it kernel panicked 2 times, fun! I quit for about 2 weeks, till i came back and made this build, trust me, it took DAYS, this build is still in its testing phase, so im releasing it for people to test it, PLEASE do not install this on your main PC until its considered stable by me or other people, if anybody has questions, contact me on TikTok (user is kitty24.ro), or my Discord page (not made yet, ill release it as soon as i finish this), logos and wallpapers were made by me in Pixlr Express, if apt (the package manager) throws tantrums, again, contact me on Tiktok, and ill send the command to fix it, anyway, this distribution is based on Ubuntu 24.04 LTS, so it uses a ancient Cinnamon desktop (Cinnamon 6.0.4), but comes pre-themed (by me..)
+This Linux distribution began because I was... bored, and couldn't find one that matched my expectations. I started with a Docker container using an Artix Linux base with OpenRC and the Cinnamon desktop environment. Since Artix themed their live boot menu and I couldn't get rid of it, I switched to a Debian base—which kernel panicked twice (fun!). I quit for about two weeks until I came back and made this build. Trust me, it took **DAYS**.
+
+This build is still in its testing phase, so I'm releasing it for people to try out. **PLEASE do not install this on your main PC** until it's considered stable by me or other testers.
+
+* **Questions & Support:** Contact me on TikTok (`@kitty24.ro`) or on my Discord server (not made yet—I'll release it as soon as I finish this).
+* **Artwork:** Logos and wallpapers were made by me in Pixlr Express.
+* **Package Manager Issues:** If `apt` throws tantrums, contact me on TikTok and I'll send you the command to fix it.
+* **Base & Desktop:** This distribution is based on Ubuntu 24.04 LTS, so it uses an older Cinnamon desktop (Cinnamon 6.0.4), but comes pre-themed (by me..).
 
 ## Getting the ISO file
 
-You can get it from here:
-
-https://drive.google.com/file/d/1aOVG8ULj9Fwwp-pIGcOXHX_eprjOirjF/view
+* **Download Page:** [Carpathian Linux 0.1 Valea (Cinnamon amd64)](https://drive.google.com/file/d/1aOVG8ULj9Fwwp-pIGcOXHX_eprjOirjF/view)
 
 ## Installation steps
 
-1. AT LEAST have a 4gb USB, the ISO, a USB flasher balenaEtcher, Fedora Media writer, and any other USB flasher that can flash Linux distributions.
-2. Flash the ISO with the USB flashers listed above.
-3. Back up your data, if you want to, then, press the key that you BIOS uses for a boot menu (for example, Dell, F12)
-4. If you have ever installed Linux Mint, the installer on Carpathian Linux, Ubiquity, is the same as Linux Mint.
-5. after the installation finishes.. just.. do your things?
+1. Have **at least a 4 GB USB drive**, the ISO file, and a USB flasher such as [balenaEtcher], [Fedora Media Writer] or any other tool that can flash Linux distributions.
+2. Flash the ISO onto your USB drive using one of the tools listed above.
+3. Back up your data (recommended), reboot your PC, and press your BIOS boot menu key (for example, F12 on Dell).
+4. Boot from the USB and follow the installer Carpathian Linux uses **Ubiquity**, the exact same installer used by Linux Mint.
+5. After the installation finishes... just... do your thing!
 
 ## How the desktop looks
 
 <div align="center">
- <img src="desktop" alt="desktop" width=700>
-<div/>
+  <img src="desktop.png" alt="Carpathian Linux desktop screenshot" width="700" />
+</div>
 
-## Steps for testers:
-- If you are one of the testers that have messaged me on TikTok, follow these steps so i can know this distribution is stable:
+## Steps for testers
 
-Test at least Sober (Roblox) or any lightweight game for Linux
+If you are one of the testers who messaged me on TikTok, follow these steps so I can verify that this distribution is stable:
 
-Test if the desktop is usable on the specific laptop or PC you have, after the system is installed, customize it however you want, do anything with it, and if its perfect, then its good..
+* Test at least **Sober** (Roblox) or any lightweight game for Linux.
+* Test if the desktop is usable on your specific laptop or PC. After the system is installed, customize it however you want, do anything with it, and if it's perfect, then it's good..
 
-Thats's all..
+That's all..
