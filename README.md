@@ -12,4 +12,7 @@
 
  ## Installation steps
 
-1 - AT LEAST have a 4gb USB, with balenaEtcher, Fedora Media writer, and any other USB flasher that can flash Linux distributions.
+1. AT LEAST have a 4gb USB, the ISO, a USB flasher balenaEtcher, Fedora Media writer, and any other USB flasher that can flash Linux distributions.
+2. Flash the ISO with the USB flashers listed above.
+3. If you have ever installed Linux Mint, the installer on Carpathian Linux, Ubiquity, is the same as Linux Mint.
+4. after the installation finishes.. just.. do your things?
