@@ -26,7 +26,9 @@ https://drive.google.com/file/d/1aOVG8ULj9Fwwp-pIGcOXHX_eprjOirjF/view
 
 ## How the desktop looks
 
-
+<div align="center">
+ <img src="desktop.png" alt="desktop" width=500>
+<div/>
 
 ## Steps for testers:
 
