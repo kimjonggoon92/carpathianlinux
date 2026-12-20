@@ -6,7 +6,7 @@
 
 ## About this distribution (TESTING VERSION)
 
-Hello! Thank you for checking out this page. If you are interested in learning about the development history and background of Carpathian Linux, read on!
+Hello! Thank you for checking out this page. If you are interested in learning about the development history and what to do wtih Carpathian Linux, read this:
 
 This Linux distribution began because I was... bored, and couldn't find one that matched my expectations. I started with a Docker container using an Artix Linux base with OpenRC and the Cinnamon desktop environment. Since Artix themed their live boot menu and I couldn't get rid of it, I switched to a Debian base—which kernel panicked twice (fun!). I quit for about two weeks until I came back and made this build. Trust me, it took **DAYS**.
 
