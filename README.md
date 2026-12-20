@@ -23,3 +23,19 @@ https://drive.google.com/file/d/1aOVG8ULj9Fwwp-pIGcOXHX_eprjOirjF/view
 3. Back up your data, if you want to, then, press the key that you BIOS uses for a boot menu (for example, Dell, F12)
 4. If you have ever installed Linux Mint, the installer on Carpathian Linux, Ubiquity, is the same as Linux Mint.
 5. after the installation finishes.. just.. do your things?
+
+## How the desktop looks
+
+
+
+## Steps for testers:
+
+- If you are one of the testers that have messaged me on TikTok, follow these steps so i can know this distribution is stable:
+
+1. Test the games
+- Test at least Sober (Roblox) or any lightweight game for Linux
+
+2. Test if the desktop is usable on the specific laptop or PC you have.
+- After the system is installed, customize it however you want, do anything with it, and if its perfect, then its good..
+
+Thats's all..
