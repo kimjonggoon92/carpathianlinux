@@ -31,13 +31,12 @@ https://drive.google.com/file/d/1aOVG8ULj9Fwwp-pIGcOXHX_eprjOirjF/view
 <div/>
 
 ## Steps for testers:
-
 - If you are one of the testers that have messaged me on TikTok, follow these steps so i can know this distribution is stable:
 
 1. Test the games
-- Test at least Sober (Roblox) or any lightweight game for Linux
+Test at least Sober (Roblox) or any lightweight game for Linux
 
-2. Test if the desktop is usable on the specific laptop or PC you have.
-- After the system is installed, customize it however you want, do anything with it, and if its perfect, then its good..
+3. Test if the desktop is usable on the specific laptop or PC you have.
+After the system is installed, customize it however you want, do anything with it, and if its perfect, then its good..
 
 Thats's all..
