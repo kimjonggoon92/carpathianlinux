@@ -32,7 +32,7 @@ This build is still in its testing phase, so I'm releasing it for people to try 
 ## How the desktop looks
 
 <div align="center">
-  <img src="desktop.png" alt="Carpathian Linux desktop screenshot" width="700" />
+  <img src="desktop" alt="Carpathian Linux desktop screenshot" width="700" />
 </div>
 
 ## Steps for testers
