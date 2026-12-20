@@ -23,7 +23,7 @@ This build is still in its testing phase, so I'm releasing it for people to try 
 
 ## Installation steps
 
-1. Have **at least a 4 GB USB drive**, the ISO file, and a USB flasher such as [balenaEtcher], [Fedora Media Writer] or any other tool that can flash Linux distributions.
+1. Have **at least a 4 GB USB drive**, the ISO file, and a USB flasher such as balenaEtcher, Fedora Media Writer or any other tool that can flash Linux distributions.
 2. Flash the ISO onto your USB drive using one of the tools listed above.
 3. Back up your data (recommended), reboot your PC, and press your BIOS boot menu key (for example, F12 on Dell).
 4. Boot from the USB and follow the installer Carpathian Linux uses **Ubiquity**, the exact same installer used by Linux Mint.
