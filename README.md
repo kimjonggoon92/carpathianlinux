@@ -1,9 +1,9 @@
 <div align="center">
 
-# carpathianlinux
+# Carpathian Linux
 
-A Linux distribution, made by a single person.
+"Freedom and simplicity, for all."
 
-<img src="logo.png" alt="carpathianlinux logo" width="200" />
+<img src="logo.png" alt="carpathianlinux logo" width="400" />
 
 </div>
